@@ -1,0 +1,284 @@
+{
+ "paperCheck": {
+  "source": "paper/main.tex",
+  "buildCommit": "72df54b9aa20e38fd3ddad06ac3f9d6b3a42e1a5",
+  "sourceMatchesBuildCommit": true,
+  "judgedCommit": "72df54b9aa20e38fd3ddad06ac3f9d6b3a42e1a5",
+  "sentences": [
+   [
+    "SciGym のベンチマークの small の分割（SciGym-small）は、反応の少ないモデルから成る。",
+    "T0/T5/C19"
+   ],
+   [
+    "SciGym-small の各問題で、提案のひな形からプロンプトを作って言語モデルに答えさせ、答えから出力を取り出して STE を計算し、STE を単純平均した。",
+    "T0/T3"
+   ],
+   [
+    "ベースラインのひな形でも、各問題からプロンプトを作って言語モデルに答えさせ、答えから出力を取り出して STE を計算し、STE を単純平均した。",
+    "T0/T4"
+   ],
+   [
+    "提案のひな形の STE の単純平均がベースラインのひな形の STE の単純平均より小さい、とはいえない。",
+    "T0/T6"
+   ],
+   [
+    "SciGym-small の問題で、提案のひな形の STE の単純平均がベースラインのひな形の STE の単純平均より小さい、とはいえない。",
+    "T0"
+   ],
+   [
+    "SciGym の論文 \\cite{scigym} を取得した。",
+    "T0/T5/C17"
+   ],
+   [
+    "STE（Simulation Trajectory Error）は、予測したシステムが正解のシステムの振る舞いにどれだけ合うかを、種ごとの時系列の軌道を比べて測る指標であり、SMAPE で測る \\cite{scigym}。",
+    "T0/T5/C18"
+   ],
+   [
+    "提案の枝では、ベースラインのひな形に反応の要素の説明と別のモデルでの答えの例を足した提案のひな形を使い、データセットの各問題から、プロンプトを作った。",
+    "T0/T3/C7"
+   ],
+   [
+    "プロンプトを言語モデル \\val{exchanges.0.model} に送り、レスポンスを受け取った。",
+    "T0/T3/C8"
+   ],
+   [
+    "言語モデルの設定値は、出力トークン数の上限が \\val{exchanges.0.settings.max_tokens}、温度が \\val{exchanges.0.settings.temperature}、シードが \\val{exchanges.0.seed} である。",
+    "T0/T3/C8"
+   ],
+   [
+    "レスポンスから、反応の要素を取り出して出力とした。",
+    "T0/T3/C9"
+   ],
+   [
+    "出力と問題の正解から、公式の評価器で STE を計算した。",
+    "T0/T3/C10"
+   ],
+   [
+    "問題ごとの STE を単純平均した。",
+    "T0/T3/C11"
+   ],
+   [
+    "ベースラインの枝では、ベースラインのひな形で、同じ手順を行った。",
+    "T0/T4"
+   ],
+   [
+    "データセット SciGym-small をダウンロードし、ファイルを得た。",
+    "T0/T1/C1"
+   ],
+   [
+    "そのファイルを読み込み、\\val{datasetDownloads.0.fields.0.count} 問の問題と正解を得た。",
+    "T0/T1/C2"
+   ],
+   [
+    "宣言した計算環境を使用した、とはいえない。",
+    "T0/T2/C3"
+   ],
+   [
+    "実験コードは \\val{code.language} で動かした。",
+    "T0/T2/C4"
+   ],
+   [
+    "言語モデルのファイルをダウンロードした。",
+    "T0/T2/C5"
+   ],
+   [
+    "llama.cpp の推論サーバーで、そのファイルのモデルを動かした。",
+    "T0/T2/C6"
+   ],
+   [
+    "提案のひな形の STE の単純平均 \\val{calls.549.returned.0.number} が、ベースラインのひな形の STE の単純平均 \\val{calls.1098.returned.0.number} より小さい、とはいえない。",
+    "T0/T6"
+   ]
+  ],
+  "unpointedSentences": [],
+  "embeddedValueChecksums": [
+   [
+    "calls.1098.returned.0.number",
+    "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+   ],
+   [
+    "calls.549.returned.0.number",
+    "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+   ],
+   [
+    "code.language",
+    "eed8df2b7c0c8061e2050f17367379200d8f18cb068560bfbb59aaabf5b6cac3"
+   ],
+   [
+    "datasetDownloads.0.fields.0.count",
+    "d80eae6e96d148b3b2abbbc6760077b66c4ea071f847dab573d507a32c4d99a5"
+   ],
+   [
+    "exchanges.0.model",
+    "8270f25710267ec112013a2bf4373eb21983fae7eed34010cfa0ae31e3cbc65c"
+   ],
+   [
+    "exchanges.0.seed",
+    "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+   ],
+   [
+    "exchanges.0.settings.max_tokens",
+    "8b926d75599a618e21f1341318e66517be26e18cc7496783d2b59758c1333be8"
+   ],
+   [
+    "exchanges.0.settings.temperature",
+    "b4af4e0d40391d3a00179d935c63b7e15ba8cd3dfa29f218dedc270bd3eb3e79"
+   ]
+  ],
+  "judgedValueChecksums": [
+   [
+    "calls.1098.returned.0.number",
+    "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+   ],
+   [
+    "calls.549.returned.0.number",
+    "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+   ],
+   [
+    "code.language",
+    "eed8df2b7c0c8061e2050f17367379200d8f18cb068560bfbb59aaabf5b6cac3"
+   ],
+   [
+    "datasetDownloads.0.fields.0.count",
+    "d80eae6e96d148b3b2abbbc6760077b66c4ea071f847dab573d507a32c4d99a5"
+   ],
+   [
+    "exchanges.0.model",
+    "8270f25710267ec112013a2bf4373eb21983fae7eed34010cfa0ae31e3cbc65c"
+   ],
+   [
+    "exchanges.0.seed",
+    "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+   ],
+   [
+    "exchanges.0.settings.max_tokens",
+    "8b926d75599a618e21f1341318e66517be26e18cc7496783d2b59758c1333be8"
+   ],
+   [
+    "exchanges.0.settings.temperature",
+    "b4af4e0d40391d3a00179d935c63b7e15ba8cd3dfa29f218dedc270bd3eb3e79"
+   ]
+  ],
+  "writtenNumbers": [],
+  "falseNodes": [
+   "T0",
+   "T0/T2",
+   "T0/T2/C3",
+   "T0/T6"
+  ],
+  "negatedSentences": [
+   "提案のひな形の STE の単純平均がベースラインのひな形の STE の単純平均より小さい、とはいえない。",
+   "SciGym-small の問題で、提案のひな形の STE の単純平均がベースラインのひな形の STE の単純平均より小さい、とはいえない。",
+   "宣言した計算環境を使用した、とはいえない。",
+   "提案のひな形の STE の単純平均 \\val{calls.549.returned.0.number} が、ベースラインのひな形の STE の単純平均 \\val{calls.1098.returned.0.number} より小さい、とはいえない。"
+  ],
+  "mainRewriteCount": 0
+ },
+ "paperJudgements": [
+  {
+   "sentence": "SciGym のベンチマークの small の分割（SciGym-small）は、反応の少ないモデルから成る。",
+   "verdict": "same",
+   "reason": ""
+  },
+  {
+   "sentence": "SciGym-small の各問題で、提案のひな形からプロンプトを作って言語モデルに答えさせ、答えから出力を取り出して STE を計算し、STE を単純平均した。",
+   "verdict": "same",
+   "reason": ""
+  },
+  {
+   "sentence": "ベースラインのひな形でも、各問題からプロンプトを作って言語モデルに答えさせ、答えから出力を取り出して STE を計算し、STE を単純平均した。",
+   "verdict": "same",
+   "reason": ""
+  },
+  {
+   "sentence": "提案のひな形の STE の単純平均がベースラインのひな形の STE の単純平均より小さい、とはいえない。",
+   "verdict": "same",
+   "reason": ""
+  },
+  {
+   "sentence": "SciGym-small の問題で、提案のひな形の STE の単純平均がベースラインのひな形の STE の単純平均より小さい、とはいえない。",
+   "verdict": "same",
+   "reason": ""
+  },
+  {
+   "sentence": "SciGym の論文 \\cite{scigym} を取得した。",
+   "verdict": "same",
+   "reason": ""
+  },
+  {
+   "sentence": "STE（Simulation Trajectory Error）は、予測したシステムが正解のシステムの振る舞いにどれだけ合うかを、種ごとの時系列の軌道を比べて測る指標であり、SMAPE で測る \\cite{scigym}。",
+   "verdict": "same",
+   "reason": ""
+  },
+  {
+   "sentence": "提案の枝では、ベースラインのひな形に反応の要素の説明と別のモデルでの答えの例を足した提案のひな形を使い、データセットの各問題から、プロンプトを作った。",
+   "verdict": "same",
+   "reason": ""
+  },
+  {
+   "sentence": "プロンプトを言語モデル \\val{exchanges.0.model} に送り、レスポンスを受け取った。",
+   "verdict": "same",
+   "reason": ""
+  },
+  {
+   "sentence": "言語モデルの設定値は、出力トークン数の上限が \\val{exchanges.0.settings.max_tokens}、温度が \\val{exchanges.0.settings.temperature}、シードが \\val{exchanges.0.seed} である。",
+   "verdict": "same",
+   "reason": ""
+  },
+  {
+   "sentence": "レスポンスから、反応の要素を取り出して出力とした。",
+   "verdict": "same",
+   "reason": ""
+  },
+  {
+   "sentence": "出力と問題の正解から、公式の評価器で STE を計算した。",
+   "verdict": "same",
+   "reason": ""
+  },
+  {
+   "sentence": "問題ごとの STE を単純平均した。",
+   "verdict": "same",
+   "reason": ""
+  },
+  {
+   "sentence": "ベースラインの枝では、ベースラインのひな形で、同じ手順を行った。",
+   "verdict": "same",
+   "reason": ""
+  },
+  {
+   "sentence": "データセット SciGym-small をダウンロードし、ファイルを得た。",
+   "verdict": "same",
+   "reason": ""
+  },
+  {
+   "sentence": "そのファイルを読み込み、\\val{datasetDownloads.0.fields.0.count} 問の問題と正解を得た。",
+   "verdict": "same",
+   "reason": ""
+  },
+  {
+   "sentence": "宣言した計算環境を使用した、とはいえない。",
+   "verdict": "same",
+   "reason": ""
+  },
+  {
+   "sentence": "実験コードは \\val{code.language} で動かした。",
+   "verdict": "same",
+   "reason": ""
+  },
+  {
+   "sentence": "言語モデルのファイルをダウンロードした。",
+   "verdict": "same",
+   "reason": ""
+  },
+  {
+   "sentence": "llama.cpp の推論サーバーで、そのファイルのモデルを動かした。",
+   "verdict": "same",
+   "reason": ""
+  },
+  {
+   "sentence": "提案のひな形の STE の単純平均 \\val{calls.549.returned.0.number} が、ベースラインのひな形の STE の単純平均 \\val{calls.1098.returned.0.number} より小さい、とはいえない。",
+   "verdict": "same",
+   "reason": ""
+  }
+ ]
+}

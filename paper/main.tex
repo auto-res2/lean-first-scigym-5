@@ -1,0 +1,53 @@
+\documentclass[twocolumn]{jarticle}
+\usepackage{jsaiac}
+\usepackage[dvipdfmx,hidelinks]{hyperref}
+% 文は \target{節}{文}（偽の節は \negtarget{節}{文}）で、ターゲット主張の木の節を 1 つ指す。値は \val{鍵} で埋め込み、数をじかに書かない
+\input{values}
+
+\title{
+\jtitle{小さな言語モデルによる SBML の反応の復元: プロンプトに反応の要素の説明と答えの例を足す}
+}
+
+\author{}
+\affiliate{}
+
+\begin{abstract}
+\target{T0/T5/C19}{SciGym のベンチマークの small の分割（SciGym-small）は、反応の少ないモデルから成る。}
+\target{T0/T3}{SciGym-small の各問題で、提案のひな形からプロンプトを作って言語モデルに答えさせ、答えから出力を取り出して STE を計算し、STE を単純平均した。}
+\target{T0/T4}{ベースラインのひな形でも、各問題からプロンプトを作って言語モデルに答えさせ、答えから出力を取り出して STE を計算し、STE を単純平均した。}
+\negtarget{T0/T6}{提案のひな形の STE の単純平均がベースラインのひな形の STE の単純平均より小さい、とはいえない。}
+\negtarget{T0}{SciGym-small の問題で、提案のひな形の STE の単純平均がベースラインのひな形の STE の単純平均より小さい、とはいえない。}
+\end{abstract}
+
+\begin{document}
+\maketitle
+
+\section{はじめに}
+\target{T0/T5/C17}{SciGym の論文 \cite{scigym} を取得した。}
+\target{T0/T5/C18}{STE（Simulation Trajectory Error）は、予測したシステムが正解のシステムの振る舞いにどれだけ合うかを、種ごとの時系列の軌道を比べて測る指標であり、SMAPE で測る \cite{scigym}。}
+
+\section{手法}
+\target{T0/T3/C7}{提案の枝では、ベースラインのひな形に反応の要素の説明と別のモデルでの答えの例を足した提案のひな形を使い、データセットの各問題から、プロンプトを作った。}
+\target{T0/T3/C8}{プロンプトを言語モデル \val{exchanges.0.model} に送り、レスポンスを受け取った。}
+\target{T0/T3/C8}{言語モデルの設定値は、出力トークン数の上限が \val{exchanges.0.settings.max_tokens}、温度が \val{exchanges.0.settings.temperature}、シードが \val{exchanges.0.seed} である。}
+\target{T0/T3/C9}{レスポンスから、反応の要素を取り出して出力とした。}
+\target{T0/T3/C10}{出力と問題の正解から、公式の評価器で STE を計算した。}
+\target{T0/T3/C11}{問題ごとの STE を単純平均した。}
+\target{T0/T4}{ベースラインの枝では、ベースラインのひな形で、同じ手順を行った。}
+
+\section{実験}
+\target{T0/T1/C1}{データセット SciGym-small をダウンロードし、ファイルを得た。}
+\target{T0/T1/C2}{そのファイルを読み込み、\val{datasetDownloads.0.fields.0.count} 問の問題と正解を得た。}
+\negtarget{T0/T2/C3}{宣言した計算環境を使用した、とはいえない。}
+\target{T0/T2/C4}{実験コードは \val{code.language} で動かした。}
+\target{T0/T2/C5}{言語モデルのファイルをダウンロードした。}
+\target{T0/T2/C6}{llama.cpp の推論サーバーで、そのファイルのモデルを動かした。}
+
+\section{結果}
+\negtarget{T0/T6}{提案のひな形の STE の単純平均 \val{calls.549.returned.0.number} が、ベースラインのひな形の STE の単純平均 \val{calls.1098.returned.0.number} より小さい、とはいえない。}
+
+\begin{thebibliography}{9}
+\bibitem{scigym} SciGym: arXiv:2507.02083v2
+\end{thebibliography}
+
+\end{document}

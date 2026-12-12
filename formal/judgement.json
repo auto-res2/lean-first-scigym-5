@@ -1,0 +1,4217 @@
+{
+ "children": [
+  {
+   "children": [
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.checkoutRecorded",
+         "reason": "",
+         "verdict": "axiom"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "DigestMatches",
+         "reason": "",
+         "verdict": "true"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.parsed",
+         "reason": "",
+         "verdict": "axiom"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.converted",
+         "reason": "",
+         "verdict": "axiom"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.commitMatches",
+         "reason": "",
+         "verdict": "true"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.declarationBeforeRun",
+         "reason": "",
+         "verdict": "true"
+        }
+       ],
+       "definition": "",
+       "kind": "L01",
+       "name": "L01",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "DownloadsDataset.recorded",
+       "reason": "",
+       "verdict": "axiom"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "DigestMatches",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "DownloadsDataset.parsed",
+       "reason": "",
+       "verdict": "axiom"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "DownloadsDataset.converted",
+       "reason": "",
+       "verdict": "axiom"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "DownloadsDataset.inRecord",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "DownloadsDataset.declaredInRecord",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "DownloadsDataset.onlyDeclared",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "DownloadsDataset.checksumMatches",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "DownloadsDataset.fieldsMatch",
+       "reason": "",
+       "verdict": "true"
+      }
+     ],
+     "definition": "DownloadsDataset",
+     "kind": "C",
+     "name": "C1",
+     "reason": "",
+     "verdict": "true"
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.checkoutRecorded",
+         "reason": "",
+         "verdict": "axiom"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "DigestMatches",
+         "reason": "",
+         "verdict": "true"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.parsed",
+         "reason": "",
+         "verdict": "axiom"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.converted",
+         "reason": "",
+         "verdict": "axiom"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.commitMatches",
+         "reason": "",
+         "verdict": "true"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.declarationBeforeRun",
+         "reason": "",
+         "verdict": "true"
+        }
+       ],
+       "definition": "",
+       "kind": "L01",
+       "name": "L01",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "LoadsDataset.recorded",
+       "reason": "",
+       "verdict": "axiom"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "DigestMatches",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "LoadsDataset.parsed",
+       "reason": "",
+       "verdict": "axiom"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "LoadsDataset.converted",
+       "reason": "",
+       "verdict": "axiom"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.complete",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.codeAtLocation",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.typesCorrespond",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.rangesMatch",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.configurationInCode",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.callsInConfiguration",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.failuresReported",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.sideEffectsDeclared",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.judgedSame",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "LoadsDataset.callCountMatches",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "LoadsDataset.functionMatches",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "LoadsDataset.callMaps",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "LoadsDataset.shapeMatches",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "LoadsDataset.valuesMatch",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "LoadsDataset.folderUnchanged",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "LoadsDataset.fieldsDeclared",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "LoadsDataset.answerReadOnlyByEvaluation",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "LoadsDataset.testDataNotViewed",
+       "reason": "",
+       "verdict": "true"
+      }
+     ],
+     "definition": "LoadsDataset",
+     "kind": "C",
+     "name": "C2",
+     "reason": "",
+     "verdict": "true"
+    }
+   ],
+   "definition": "",
+   "kind": "T",
+   "name": "T1",
+   "reason": "",
+   "verdict": "true"
+  },
+  {
+   "children": [
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.checkoutRecorded",
+         "reason": "",
+         "verdict": "axiom"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "DigestMatches",
+         "reason": "",
+         "verdict": "true"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.parsed",
+         "reason": "",
+         "verdict": "axiom"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.converted",
+         "reason": "",
+         "verdict": "axiom"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.commitMatches",
+         "reason": "",
+         "verdict": "true"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.declarationBeforeRun",
+         "reason": "",
+         "verdict": "true"
+        }
+       ],
+       "definition": "",
+       "kind": "L01",
+       "name": "L01",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "UsesEnvironment.machineRecorded",
+       "reason": "",
+       "verdict": "axiom"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "UsesEnvironment.parallelismRecorded",
+       "reason": "",
+       "verdict": "axiom"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "UsesEnvironment.usageRecorded",
+       "reason": "",
+       "verdict": "axiom"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "UsesEnvironment.maxMemoryRecorded",
+       "reason": "",
+       "verdict": "axiom"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "DigestMatches",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "UsesEnvironment.parsed",
+       "reason": "",
+       "verdict": "axiom"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "UsesEnvironment.converted",
+       "reason": "",
+       "verdict": "axiom"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "UsesEnvironment.environmentMatches",
+       "reason": "",
+       "verdict": "false"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "UsesEnvironment.parallelismMatches",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "UsesEnvironment.usageWithinParallelism",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "UsesEnvironment.usageWithinMaxMemory",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "UsesEnvironment.maxMemoryWithinLimit",
+       "reason": "",
+       "verdict": "true"
+      }
+     ],
+     "definition": "UsesEnvironment",
+     "kind": "C",
+     "name": "C3",
+     "reason": "",
+     "verdict": "false"
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.checkoutRecorded",
+         "reason": "",
+         "verdict": "axiom"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "DigestMatches",
+         "reason": "",
+         "verdict": "true"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.parsed",
+         "reason": "",
+         "verdict": "axiom"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.converted",
+         "reason": "",
+         "verdict": "axiom"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.commitMatches",
+         "reason": "",
+         "verdict": "true"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.declarationBeforeRun",
+         "reason": "",
+         "verdict": "true"
+        }
+       ],
+       "definition": "",
+       "kind": "L01",
+       "name": "L01",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "UsesCode.languageRecorded",
+       "reason": "",
+       "verdict": "axiom"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "UsesCode.executionRecorded",
+       "reason": "",
+       "verdict": "axiom"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "DigestMatches",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "UsesCode.parsed",
+       "reason": "",
+       "verdict": "axiom"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "UsesCode.converted",
+       "reason": "",
+       "verdict": "axiom"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "UsesCode.languageMatches",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "UsesCode.gitDependenciesMatch",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "UsesCode.executionMatches",
+       "reason": "",
+       "verdict": "true"
+      }
+     ],
+     "definition": "UsesCode",
+     "kind": "C",
+     "name": "C4",
+     "reason": "",
+     "verdict": "true"
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.checkoutRecorded",
+         "reason": "",
+         "verdict": "axiom"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "DigestMatches",
+         "reason": "",
+         "verdict": "true"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.parsed",
+         "reason": "",
+         "verdict": "axiom"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.converted",
+         "reason": "",
+         "verdict": "axiom"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.commitMatches",
+         "reason": "",
+         "verdict": "true"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.declarationBeforeRun",
+         "reason": "",
+         "verdict": "true"
+        }
+       ],
+       "definition": "",
+       "kind": "L01",
+       "name": "L01",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "DownloadsModel.recorded",
+       "reason": "",
+       "verdict": "axiom"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "DigestMatches",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "DownloadsModel.parsed",
+       "reason": "",
+       "verdict": "axiom"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "DownloadsModel.converted",
+       "reason": "",
+       "verdict": "axiom"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "DownloadsModel.inRecord",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "DownloadsModel.declaredInRecord",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "DownloadsModel.checksumMatches",
+       "reason": "",
+       "verdict": "true"
+      }
+     ],
+     "definition": "DownloadsModel",
+     "kind": "C",
+     "name": "C5",
+     "reason": "",
+     "verdict": "true"
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.checkoutRecorded",
+         "reason": "",
+         "verdict": "axiom"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "DigestMatches",
+         "reason": "",
+         "verdict": "true"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.parsed",
+         "reason": "",
+         "verdict": "axiom"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.converted",
+         "reason": "",
+         "verdict": "axiom"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.commitMatches",
+         "reason": "",
+         "verdict": "true"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.declarationBeforeRun",
+         "reason": "",
+         "verdict": "true"
+        }
+       ],
+       "definition": "",
+       "kind": "L01",
+       "name": "L01",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "RunsInferenceServer.archiveRecorded",
+       "reason": "",
+       "verdict": "axiom"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "RunsInferenceServer.executionRecorded",
+       "reason": "",
+       "verdict": "axiom"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "RunsInferenceServer.parallelismRecorded",
+       "reason": "",
+       "verdict": "axiom"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "RunsInferenceServer.usageRecorded",
+       "reason": "",
+       "verdict": "axiom"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "RunsInferenceServer.maxMemoryRecorded",
+       "reason": "",
+       "verdict": "axiom"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "RunsInferenceServer.answerRecorded",
+       "reason": "",
+       "verdict": "axiom"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "RunsInferenceServer.loadedModelRecorded",
+       "reason": "",
+       "verdict": "axiom"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "RunsInferenceServer.logRecorded",
+       "reason": "",
+       "verdict": "axiom"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "DigestMatches",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "RunsInferenceServer.parsed",
+       "reason": "",
+       "verdict": "axiom"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "RunsInferenceServer.converted",
+       "reason": "",
+       "verdict": "axiom"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "RunsInferenceServer.loadedModelMatches",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "RunsInferenceServer.chatTemplateApplied",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "RunsInferenceServer.noTruncation",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "RunsInferenceServer.processedCountMatches",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "RunsInferenceServer.archiveMatches",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "RunsInferenceServer.commandMatches",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "RunsInferenceServer.parallelismMatches",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "RunsInferenceServer.usageWithinParallelism",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "RunsInferenceServer.usageWithinMaxMemory",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "RunsInferenceServer.maxMemoryWithinLimit",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "RunsInferenceServer.contextLengthMatches",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "RunsInferenceServer.concurrencyMatches",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "RunsInferenceServer.noCachedTokens",
+       "reason": "",
+       "verdict": "true"
+      }
+     ],
+     "definition": "RunsInferenceServer",
+     "kind": "C",
+     "name": "C6",
+     "reason": "",
+     "verdict": "true"
+    }
+   ],
+   "definition": "",
+   "kind": "T",
+   "name": "T2",
+   "reason": "",
+   "verdict": "false"
+  },
+  {
+   "children": [
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.checkoutRecorded",
+         "reason": "",
+         "verdict": "axiom"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "DigestMatches",
+         "reason": "",
+         "verdict": "true"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.parsed",
+         "reason": "",
+         "verdict": "axiom"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.converted",
+         "reason": "",
+         "verdict": "axiom"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.commitMatches",
+         "reason": "",
+         "verdict": "true"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.declarationBeforeRun",
+         "reason": "",
+         "verdict": "true"
+        }
+       ],
+       "definition": "",
+       "kind": "L01",
+       "name": "L01",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "CreatesPrompts.recorded",
+       "reason": "",
+       "verdict": "axiom"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "DigestMatches",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "CreatesPrompts.parsed",
+       "reason": "",
+       "verdict": "axiom"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "CreatesPrompts.converted",
+       "reason": "",
+       "verdict": "axiom"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.complete",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.codeAtLocation",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.typesCorrespond",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.rangesMatch",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.configurationInCode",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.callsInConfiguration",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.failuresReported",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.sideEffectsDeclared",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.judgedSame",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "CreatesPrompts.writesMatch",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "CreatesPrompts.callsMap",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "CreatesPrompts.templateApplied",
+       "reason": "",
+       "verdict": "true"
+      }
+     ],
+     "definition": "CreatesPrompts",
+     "kind": "C",
+     "name": "C7",
+     "reason": "",
+     "verdict": "true"
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.checkoutRecorded",
+         "reason": "",
+         "verdict": "axiom"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "DigestMatches",
+         "reason": "",
+         "verdict": "true"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.parsed",
+         "reason": "",
+         "verdict": "axiom"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.converted",
+         "reason": "",
+         "verdict": "axiom"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.commitMatches",
+         "reason": "",
+         "verdict": "true"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.declarationBeforeRun",
+         "reason": "",
+         "verdict": "true"
+        }
+       ],
+       "definition": "",
+       "kind": "L01",
+       "name": "L01",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "CallsLlm.recorded",
+       "reason": "",
+       "verdict": "axiom"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "CallsLlm.exchangesRecorded",
+       "reason": "",
+       "verdict": "axiom"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "CallsLlm.connectionsOnlyRelay",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "DigestMatches",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "CallsLlm.parsed",
+       "reason": "",
+       "verdict": "axiom"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "CallsLlm.converted",
+       "reason": "",
+       "verdict": "axiom"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.complete",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.codeAtLocation",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.typesCorrespond",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.rangesMatch",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.configurationInCode",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.callsInConfiguration",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.failuresReported",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.sideEffectsDeclared",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.judgedSame",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "CallsLlm.responseWritesMatch",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "CallsLlm.requestsMatch",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "CallsLlm.promptReadsMatch",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "CallsLlm.requestPromptsMatch",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "CallsLlm.writtenResponsesMatchRelay",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "CallsLlm.callsMap",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "CallsLlm.modelMatches",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "CallsLlm.samplingMatches",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "CallsLlm.sentToStartedServer",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "CallsLlm.noAnswerInPrompts",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "CallsLlm.requestCountMatches",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "CallsLlm.seedMatches",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "CallsLlm.serverVersionMatches",
+       "reason": "",
+       "verdict": "true"
+      }
+     ],
+     "definition": "CallsLlm",
+     "kind": "C",
+     "name": "C8",
+     "reason": "",
+     "verdict": "true"
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.checkoutRecorded",
+         "reason": "",
+         "verdict": "axiom"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "DigestMatches",
+         "reason": "",
+         "verdict": "true"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.parsed",
+         "reason": "",
+         "verdict": "axiom"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.converted",
+         "reason": "",
+         "verdict": "axiom"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.commitMatches",
+         "reason": "",
+         "verdict": "true"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.declarationBeforeRun",
+         "reason": "",
+         "verdict": "true"
+        }
+       ],
+       "definition": "",
+       "kind": "L01",
+       "name": "L01",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "ExtractsOutputs.recorded",
+       "reason": "",
+       "verdict": "axiom"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "DigestMatches",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "ExtractsOutputs.parsed",
+       "reason": "",
+       "verdict": "axiom"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "ExtractsOutputs.converted",
+       "reason": "",
+       "verdict": "axiom"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.complete",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.codeAtLocation",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.typesCorrespond",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.rangesMatch",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.configurationInCode",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.callsInConfiguration",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.failuresReported",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.sideEffectsDeclared",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.judgedSame",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "ExtractsOutputs.outputWritesMatch",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "ExtractsOutputs.responseReadsMatch",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "ExtractsOutputs.callsMap",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "ExtractsOutputs.fromInputs",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "ExtractsOutputs.outputCountMatches",
+       "reason": "",
+       "verdict": "true"
+      }
+     ],
+     "definition": "ExtractsOutputs",
+     "kind": "C",
+     "name": "C9",
+     "reason": "",
+     "verdict": "true"
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.checkoutRecorded",
+         "reason": "",
+         "verdict": "axiom"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "DigestMatches",
+         "reason": "",
+         "verdict": "true"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.parsed",
+         "reason": "",
+         "verdict": "axiom"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.converted",
+         "reason": "",
+         "verdict": "axiom"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.commitMatches",
+         "reason": "",
+         "verdict": "true"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.declarationBeforeRun",
+         "reason": "",
+         "verdict": "true"
+        }
+       ],
+       "definition": "",
+       "kind": "L01",
+       "name": "L01",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "ComputesMetric.recorded",
+       "reason": "",
+       "verdict": "axiom"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "ComputesMetric.valuesOutput",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "DigestMatches",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "ComputesMetric.parsed",
+       "reason": "",
+       "verdict": "axiom"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "ComputesMetric.converted",
+       "reason": "",
+       "verdict": "axiom"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.complete",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.codeAtLocation",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.typesCorrespond",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.rangesMatch",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.configurationInCode",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.callsInConfiguration",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.failuresReported",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.sideEffectsDeclared",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.judgedSame",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "ComputesMetric.functionMatches",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "ComputesMetric.callsMap",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "ComputesMetric.rowsAligned",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "ComputesMetric.failedValueMatches",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "ComputesMetric.emptyPredictionsFailed",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "ComputesMetric.outputWritersMatch",
+       "reason": "",
+       "verdict": "true"
+      }
+     ],
+     "definition": "ComputesMetric",
+     "kind": "C",
+     "name": "C10",
+     "reason": "",
+     "verdict": "true"
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.checkoutRecorded",
+         "reason": "",
+         "verdict": "axiom"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "DigestMatches",
+         "reason": "",
+         "verdict": "true"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.parsed",
+         "reason": "",
+         "verdict": "axiom"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.converted",
+         "reason": "",
+         "verdict": "axiom"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.commitMatches",
+         "reason": "",
+         "verdict": "true"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.declarationBeforeRun",
+         "reason": "",
+         "verdict": "true"
+        }
+       ],
+       "definition": "",
+       "kind": "L01",
+       "name": "L01",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Aggregates.recorded",
+       "reason": "",
+       "verdict": "axiom"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Aggregates.valueOutput",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "DigestMatches",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Aggregates.parsed",
+       "reason": "",
+       "verdict": "axiom"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Aggregates.converted",
+       "reason": "",
+       "verdict": "axiom"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.complete",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.codeAtLocation",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.typesCorrespond",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.rangesMatch",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.configurationInCode",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.callsInConfiguration",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.failuresReported",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.sideEffectsDeclared",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.judgedSame",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Aggregates.functionMatches",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Aggregates.computedAsDeclared",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Aggregates.callMaps",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Aggregates.runValuesPassed",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Aggregates.runCountMatches",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Aggregates.outputWritersMatch",
+       "reason": "",
+       "verdict": "true"
+      }
+     ],
+     "definition": "Aggregates",
+     "kind": "C",
+     "name": "C11",
+     "reason": "",
+     "verdict": "true"
+    }
+   ],
+   "definition": "",
+   "kind": "T",
+   "name": "T3",
+   "reason": "",
+   "verdict": "true"
+  },
+  {
+   "children": [
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.checkoutRecorded",
+         "reason": "",
+         "verdict": "axiom"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "DigestMatches",
+         "reason": "",
+         "verdict": "true"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.parsed",
+         "reason": "",
+         "verdict": "axiom"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.converted",
+         "reason": "",
+         "verdict": "axiom"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.commitMatches",
+         "reason": "",
+         "verdict": "true"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.declarationBeforeRun",
+         "reason": "",
+         "verdict": "true"
+        }
+       ],
+       "definition": "",
+       "kind": "L01",
+       "name": "L01",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "CreatesPrompts.recorded",
+       "reason": "",
+       "verdict": "axiom"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "DigestMatches",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "CreatesPrompts.parsed",
+       "reason": "",
+       "verdict": "axiom"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "CreatesPrompts.converted",
+       "reason": "",
+       "verdict": "axiom"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.complete",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.codeAtLocation",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.typesCorrespond",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.rangesMatch",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.configurationInCode",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.callsInConfiguration",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.failuresReported",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.sideEffectsDeclared",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.judgedSame",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "CreatesPrompts.writesMatch",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "CreatesPrompts.callsMap",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "CreatesPrompts.templateApplied",
+       "reason": "",
+       "verdict": "true"
+      }
+     ],
+     "definition": "CreatesPrompts",
+     "kind": "C",
+     "name": "C12",
+     "reason": "",
+     "verdict": "true"
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.checkoutRecorded",
+         "reason": "",
+         "verdict": "axiom"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "DigestMatches",
+         "reason": "",
+         "verdict": "true"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.parsed",
+         "reason": "",
+         "verdict": "axiom"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.converted",
+         "reason": "",
+         "verdict": "axiom"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.commitMatches",
+         "reason": "",
+         "verdict": "true"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.declarationBeforeRun",
+         "reason": "",
+         "verdict": "true"
+        }
+       ],
+       "definition": "",
+       "kind": "L01",
+       "name": "L01",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "CallsLlm.recorded",
+       "reason": "",
+       "verdict": "axiom"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "CallsLlm.exchangesRecorded",
+       "reason": "",
+       "verdict": "axiom"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "CallsLlm.connectionsOnlyRelay",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "DigestMatches",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "CallsLlm.parsed",
+       "reason": "",
+       "verdict": "axiom"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "CallsLlm.converted",
+       "reason": "",
+       "verdict": "axiom"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.complete",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.codeAtLocation",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.typesCorrespond",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.rangesMatch",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.configurationInCode",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.callsInConfiguration",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.failuresReported",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.sideEffectsDeclared",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.judgedSame",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "CallsLlm.responseWritesMatch",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "CallsLlm.requestsMatch",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "CallsLlm.promptReadsMatch",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "CallsLlm.requestPromptsMatch",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "CallsLlm.writtenResponsesMatchRelay",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "CallsLlm.callsMap",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "CallsLlm.modelMatches",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "CallsLlm.samplingMatches",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "CallsLlm.sentToStartedServer",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "CallsLlm.noAnswerInPrompts",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "CallsLlm.requestCountMatches",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "CallsLlm.seedMatches",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "CallsLlm.serverVersionMatches",
+       "reason": "",
+       "verdict": "true"
+      }
+     ],
+     "definition": "CallsLlm",
+     "kind": "C",
+     "name": "C13",
+     "reason": "",
+     "verdict": "true"
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.checkoutRecorded",
+         "reason": "",
+         "verdict": "axiom"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "DigestMatches",
+         "reason": "",
+         "verdict": "true"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.parsed",
+         "reason": "",
+         "verdict": "axiom"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.converted",
+         "reason": "",
+         "verdict": "axiom"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.commitMatches",
+         "reason": "",
+         "verdict": "true"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.declarationBeforeRun",
+         "reason": "",
+         "verdict": "true"
+        }
+       ],
+       "definition": "",
+       "kind": "L01",
+       "name": "L01",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "ExtractsOutputs.recorded",
+       "reason": "",
+       "verdict": "axiom"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "DigestMatches",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "ExtractsOutputs.parsed",
+       "reason": "",
+       "verdict": "axiom"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "ExtractsOutputs.converted",
+       "reason": "",
+       "verdict": "axiom"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.complete",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.codeAtLocation",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.typesCorrespond",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.rangesMatch",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.configurationInCode",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.callsInConfiguration",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.failuresReported",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.sideEffectsDeclared",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.judgedSame",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "ExtractsOutputs.outputWritesMatch",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "ExtractsOutputs.responseReadsMatch",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "ExtractsOutputs.callsMap",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "ExtractsOutputs.fromInputs",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "ExtractsOutputs.outputCountMatches",
+       "reason": "",
+       "verdict": "true"
+      }
+     ],
+     "definition": "ExtractsOutputs",
+     "kind": "C",
+     "name": "C14",
+     "reason": "",
+     "verdict": "true"
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.checkoutRecorded",
+         "reason": "",
+         "verdict": "axiom"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "DigestMatches",
+         "reason": "",
+         "verdict": "true"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.parsed",
+         "reason": "",
+         "verdict": "axiom"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.converted",
+         "reason": "",
+         "verdict": "axiom"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.commitMatches",
+         "reason": "",
+         "verdict": "true"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.declarationBeforeRun",
+         "reason": "",
+         "verdict": "true"
+        }
+       ],
+       "definition": "",
+       "kind": "L01",
+       "name": "L01",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "ComputesMetric.recorded",
+       "reason": "",
+       "verdict": "axiom"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "ComputesMetric.valuesOutput",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "DigestMatches",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "ComputesMetric.parsed",
+       "reason": "",
+       "verdict": "axiom"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "ComputesMetric.converted",
+       "reason": "",
+       "verdict": "axiom"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.complete",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.codeAtLocation",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.typesCorrespond",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.rangesMatch",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.configurationInCode",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.callsInConfiguration",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.failuresReported",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.sideEffectsDeclared",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.judgedSame",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "ComputesMetric.functionMatches",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "ComputesMetric.callsMap",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "ComputesMetric.rowsAligned",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "ComputesMetric.failedValueMatches",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "ComputesMetric.emptyPredictionsFailed",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "ComputesMetric.outputWritersMatch",
+       "reason": "",
+       "verdict": "true"
+      }
+     ],
+     "definition": "ComputesMetric",
+     "kind": "C",
+     "name": "C15",
+     "reason": "",
+     "verdict": "true"
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.checkoutRecorded",
+         "reason": "",
+         "verdict": "axiom"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "DigestMatches",
+         "reason": "",
+         "verdict": "true"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.parsed",
+         "reason": "",
+         "verdict": "axiom"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.converted",
+         "reason": "",
+         "verdict": "axiom"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.commitMatches",
+         "reason": "",
+         "verdict": "true"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.declarationBeforeRun",
+         "reason": "",
+         "verdict": "true"
+        }
+       ],
+       "definition": "",
+       "kind": "L01",
+       "name": "L01",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Aggregates.recorded",
+       "reason": "",
+       "verdict": "axiom"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Aggregates.valueOutput",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "DigestMatches",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Aggregates.parsed",
+       "reason": "",
+       "verdict": "axiom"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Aggregates.converted",
+       "reason": "",
+       "verdict": "axiom"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.complete",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.codeAtLocation",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.typesCorrespond",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.rangesMatch",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.configurationInCode",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.callsInConfiguration",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.failuresReported",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.sideEffectsDeclared",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.judgedSame",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Aggregates.functionMatches",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Aggregates.computedAsDeclared",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Aggregates.callMaps",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Aggregates.runValuesPassed",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Aggregates.runCountMatches",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Aggregates.outputWritersMatch",
+       "reason": "",
+       "verdict": "true"
+      }
+     ],
+     "definition": "Aggregates",
+     "kind": "C",
+     "name": "C16",
+     "reason": "",
+     "verdict": "true"
+    }
+   ],
+   "definition": "",
+   "kind": "T",
+   "name": "T4",
+   "reason": "",
+   "verdict": "true"
+  },
+  {
+   "children": [
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.checkoutRecorded",
+         "reason": "",
+         "verdict": "axiom"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "DigestMatches",
+         "reason": "",
+         "verdict": "true"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.parsed",
+         "reason": "",
+         "verdict": "axiom"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.converted",
+         "reason": "",
+         "verdict": "axiom"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.commitMatches",
+         "reason": "",
+         "verdict": "true"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.declarationBeforeRun",
+         "reason": "",
+         "verdict": "true"
+        }
+       ],
+       "definition": "",
+       "kind": "L01",
+       "name": "L01",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "RetrievesLiterature.searchRecorded",
+       "reason": "",
+       "verdict": "axiom"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "RetrievesLiterature.recorded",
+       "reason": "",
+       "verdict": "axiom"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "DigestMatches",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "RetrievesLiterature.parsed",
+       "reason": "",
+       "verdict": "axiom"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "RetrievesLiterature.converted",
+       "reason": "",
+       "verdict": "axiom"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "RetrievesLiterature.sourceMatches",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "RetrievesLiterature.checksumMatches",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "RetrievesLiterature.logIntact",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "RetrievesLiterature.inSearchResults",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "RetrievesLiterature.noRetrievalOutsideSearch",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "RetrievesLiterature.userGiven",
+       "reason": "",
+       "verdict": "true"
+      }
+     ],
+     "definition": "RetrievesLiterature",
+     "kind": "C",
+     "name": "C17",
+     "reason": "",
+     "verdict": "true"
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.checkoutRecorded",
+         "reason": "",
+         "verdict": "axiom"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "DigestMatches",
+         "reason": "",
+         "verdict": "true"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.parsed",
+         "reason": "",
+         "verdict": "axiom"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.converted",
+         "reason": "",
+         "verdict": "axiom"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.commitMatches",
+         "reason": "",
+         "verdict": "true"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.declarationBeforeRun",
+         "reason": "",
+         "verdict": "true"
+        }
+       ],
+       "definition": "",
+       "kind": "L01",
+       "name": "L01",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "RefersToEntry.contentMatches",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "RefersToEntry.headersMatch",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "RefersToEntry.sentenceSupportsMeaning",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "RefersToEntry.figureRead",
+       "reason": "その場合でない",
+       "verdict": "true"
+      }
+     ],
+     "definition": "RefersToEntry",
+     "kind": "C",
+     "name": "C18",
+     "reason": "",
+     "verdict": "true"
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.checkoutRecorded",
+         "reason": "",
+         "verdict": "axiom"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "DigestMatches",
+         "reason": "",
+         "verdict": "true"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.parsed",
+         "reason": "",
+         "verdict": "axiom"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.converted",
+         "reason": "",
+         "verdict": "axiom"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.commitMatches",
+         "reason": "",
+         "verdict": "true"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.declarationBeforeRun",
+         "reason": "",
+         "verdict": "true"
+        }
+       ],
+       "definition": "",
+       "kind": "L01",
+       "name": "L01",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "RefersToEntry.contentMatches",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "RefersToEntry.headersMatch",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "RefersToEntry.sentenceSupportsMeaning",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "RefersToEntry.figureRead",
+       "reason": "その場合でない",
+       "verdict": "true"
+      }
+     ],
+     "definition": "RefersToEntry",
+     "kind": "C",
+     "name": "C19",
+     "reason": "",
+     "verdict": "true"
+    }
+   ],
+   "definition": "",
+   "kind": "T",
+   "name": "T5",
+   "reason": "",
+   "verdict": "true"
+  },
+  {
+   "children": [
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.checkoutRecorded",
+         "reason": "",
+         "verdict": "axiom"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "DigestMatches",
+         "reason": "",
+         "verdict": "true"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.parsed",
+         "reason": "",
+         "verdict": "axiom"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.converted",
+         "reason": "",
+         "verdict": "axiom"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.commitMatches",
+         "reason": "",
+         "verdict": "true"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.declarationBeforeRun",
+         "reason": "",
+         "verdict": "true"
+        }
+       ],
+       "definition": "",
+       "kind": "L01",
+       "name": "L01",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Aggregates.recorded",
+       "reason": "",
+       "verdict": "axiom"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Aggregates.valueOutput",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "DigestMatches",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Aggregates.parsed",
+       "reason": "",
+       "verdict": "axiom"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Aggregates.converted",
+       "reason": "",
+       "verdict": "axiom"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.complete",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.codeAtLocation",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.typesCorrespond",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.rangesMatch",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.configurationInCode",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.callsInConfiguration",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.failuresReported",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.sideEffectsDeclared",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.judgedSame",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Aggregates.functionMatches",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Aggregates.computedAsDeclared",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Aggregates.callMaps",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Aggregates.runValuesPassed",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Aggregates.runCountMatches",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Aggregates.outputWritersMatch",
+       "reason": "",
+       "verdict": "true"
+      }
+     ],
+     "definition": "Aggregates",
+     "kind": "C",
+     "name": "C11",
+     "reason": "",
+     "verdict": "true"
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.checkoutRecorded",
+         "reason": "",
+         "verdict": "axiom"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "DigestMatches",
+         "reason": "",
+         "verdict": "true"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.parsed",
+         "reason": "",
+         "verdict": "axiom"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.converted",
+         "reason": "",
+         "verdict": "axiom"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.commitMatches",
+         "reason": "",
+         "verdict": "true"
+        },
+        {
+         "children": [],
+         "definition": "",
+         "kind": "R",
+         "name": "L01.declarationBeforeRun",
+         "reason": "",
+         "verdict": "true"
+        }
+       ],
+       "definition": "",
+       "kind": "L01",
+       "name": "L01",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Aggregates.recorded",
+       "reason": "",
+       "verdict": "axiom"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Aggregates.valueOutput",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "DigestMatches",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Aggregates.parsed",
+       "reason": "",
+       "verdict": "axiom"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Aggregates.converted",
+       "reason": "",
+       "verdict": "axiom"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.complete",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.codeAtLocation",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.typesCorrespond",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.rangesMatch",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.configurationInCode",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.callsInConfiguration",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.failuresReported",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.sideEffectsDeclared",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Specification.judgedSame",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Aggregates.functionMatches",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Aggregates.computedAsDeclared",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Aggregates.callMaps",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Aggregates.runValuesPassed",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Aggregates.runCountMatches",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "definition": "",
+       "kind": "R",
+       "name": "Aggregates.outputWritersMatch",
+       "reason": "",
+       "verdict": "true"
+      }
+     ],
+     "definition": "Aggregates",
+     "kind": "C",
+     "name": "C16",
+     "reason": "",
+     "verdict": "true"
+    },
+    {
+     "children": [],
+     "definition": "",
+     "kind": "math",
+     "name": "∃ x ∈ (aggregateOf Values.record meanP.function.name).number.toList,\n  ∃ y ∈ (aggregateOf Values.record meanB.function.name).number.toList, x < y",
+     "reason": "",
+     "verdict": "false"
+    }
+   ],
+   "definition": "",
+   "kind": "T",
+   "name": "T6",
+   "reason": "",
+   "verdict": "false"
+  }
+ ],
+ "definition": "",
+ "kind": "T",
+ "name": "T0",
+ "reason": "",
+ "verdict": "false"
+}

@@ -1,0 +1,16 @@
+[project]
+name = "lean-first-scigym-5"
+version = "0.1.0"
+requires-python = "==3.12.*"
+dependencies = [
+    "scigym",
+    "pygraphviz==2.0.4",
+    "pyarrow",
+    "pydantic",
+]
+
+[tool.uv]
+package = false
+
+[tool.uv.sources]
+scigym = { git = "https://github.com/h4duan/SciGym", rev = "88a7b93609e35b6ecb4eb343d816d6ff09256c6a" }

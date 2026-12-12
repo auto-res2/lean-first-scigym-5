@@ -1,0 +1,46 @@
+name: build_paper
+run-name: build_paper
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: astral-sh/setup-uv@v6
+
+      - name: TeX を入れる
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends texlive-lang-japanese texlive-latex-recommended texlive-latex-extra texlive-fonts-recommended fonts-ipaexfont
+
+      # 埋め込みの定義（values.tex）と、埋め込んだ値（embedded.json）と、開発用の版（review.tex）を、この commit の判定の結果（formal/values.json、formal/judgement.json）から作る
+      - run: uv run --no-project --python 3.13 --with "$(cat formal/verification_mechanism.txt)" python -m lean_first_verification paper_build paper/main.tex
+
+      - name: PDF をビルドする
+        working-directory: paper
+        run: |
+          for name in main review; do
+            platex -halt-on-error -interaction=nonstopmode "$name.tex"
+            platex -halt-on-error -interaction=nonstopmode "$name.tex"
+            dvipdfmx -f ptex-ipaex.map "$name.dvi"
+          done
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: paper
+          path: |
+            paper/main.tex
+            paper/values.tex
+            paper/embedded.json
+            paper/main.pdf
+            paper/review.tex
+            paper/values_review.tex
+            paper/review.pdf
+          if-no-files-found: error

@@ -44,44 +44,44 @@ def C4 (record : Record) : Prop := UsesCode record code
 -- モデル model をダウンロードし、ファイルを得る
 def C5 (record : Record) : Prop := DownloadsModel record model (modelFileOf record model.location)
 
--- 推論サーバー server で、ダウンロードしたモデルのファイルを動かす
+-- 推論サーバー server で、ダウンロードしたモデルのファイルを実行する
 def C6 (record : Record) : Prop := RunsInferenceServer record server (modelFileOf record model.location)
 
--- データセットの各問題から、関数 proposed で、提案のひな形のプロンプトを作る
+-- データセットから、関数 proposed で、提案テンプレートを用いてプロンプトを作成する
 def C7 (record : Record) : Prop := CreatesPrompts record (dataset record) proposed (writtenOf record proposed.function.name)
 
--- 提案のひな形のプロンプトを、関数 llmP で、LLM（モデル servedModel、設定値 settings）に送り、レスポンスを受け取る
+-- 提案テンプレートで作成したプロンプトを、関数 llmP で、LLM（モデル servedModel、設定値 settings）に入力し、応答を得る
 def C8 (record : Record) : Prop :=
   CallsLlm record (writtenOf record proposed.function.name) llmP servedModel settings (writtenOf record llmP.function.name)
 
--- 提案のひな形のレスポンスから、関数 extractP で、出力を取り出す
+-- 提案テンプレートで得た応答から、関数 extractP で、出力を抽出する
 def C9 (record : Record) : Prop :=
   ExtractsOutputs record (writtenOf record llmP.function.name) extractP (writtenOf record extractP.function.name)
 
--- 提案のひな形の出力と、問題の正解から、関数 steP で、STE を計算する
+-- 提案テンプレートで得た出力と正解から、関数 steP で、STE を計算する
 def C10 (record : Record) : Prop :=
   ComputesMetric record (writtenOf record extractP.function.name) (dataset record) steP (firstReturnedOf record steP.function.name)
 
--- 提案のひな形の STE を、関数 meanP で、単純平均する
+-- 提案テンプレートで得た STE を、関数 meanP で平均する
 def C11 (record : Record) : Prop :=
   Aggregates record (firstReturnedOf record steP.function.name) meanP (aggregateOf record meanP.function.name)
 
--- データセットの各問題から、関数 baseline で、ベースラインのひな形のプロンプトを作る
+-- データセットから、関数 baseline で、ベースラインテンプレートを用いてプロンプトを作成する
 def C12 (record : Record) : Prop := CreatesPrompts record (dataset record) baseline (writtenOf record baseline.function.name)
 
--- ベースラインのひな形のプロンプトを、関数 llmB で、LLM（モデル servedModel、設定値 settings）に送り、レスポンスを受け取る
+-- ベースラインテンプレートで作成したプロンプトを、関数 llmB で、LLM（モデル servedModel、設定値 settings）に入力し、応答を得る
 def C13 (record : Record) : Prop :=
   CallsLlm record (writtenOf record baseline.function.name) llmB servedModel settings (writtenOf record llmB.function.name)
 
--- ベースラインのひな形のレスポンスから、関数 extractB で、出力を取り出す
+-- ベースラインテンプレートで得た応答から、関数 extractB で、出力を抽出する
 def C14 (record : Record) : Prop :=
   ExtractsOutputs record (writtenOf record llmB.function.name) extractB (writtenOf record extractB.function.name)
 
--- ベースラインのひな形の出力と、問題の正解から、関数 steB で、STE を計算する
+-- ベースラインテンプレートで得た出力と正解から、関数 steB で、STE を計算する
 def C15 (record : Record) : Prop :=
   ComputesMetric record (writtenOf record extractB.function.name) (dataset record) steB (firstReturnedOf record steB.function.name)
 
--- ベースラインのひな形の STE を、関数 meanB で、単純平均する
+-- ベースラインテンプレートで得た STE を、関数 meanB で平均する
 def C16 (record : Record) : Prop :=
   Aggregates record (firstReturnedOf record steB.function.name) meanB (aggregateOf record meanB.function.name)
 
@@ -99,22 +99,22 @@ def C19 (record : Record) : Prop := RefersToEntry record scigymPaper scigymSmall
 -- データセット scigymSmall をダウンロードしてファイルを得て、そのファイルを関数 loadScigym で読み込み、データセットを得る
 def T1 (record : Record) : Prop := C1 record ∧ C2 record
 
--- 計算環境 env と、コードと依存ライブラリ code を使い、モデル model をダウンロードしてファイルを得て、推論サーバー server でそのモデルを動かす
+-- 計算環境 env と、コードと依存ライブラリ code を使用し、モデル model をダウンロードしてファイルを得て、推論サーバー server でそのモデルを実行する
 def T2 (record : Record) : Prop := C3 record ∧ C4 record ∧ C5 record ∧ C6 record
 
--- 提案のひな形で、プロンプトを作り、LLM に送ってレスポンスを受け取り、出力を取り出し、STE を計算し、STE を単純平均する
+-- 提案テンプレートを用いてプロンプトを作成し、LLM に入力して応答を得て、出力を抽出し、STE を計算して平均する
 def T3 (record : Record) : Prop := C7 record ∧ C8 record ∧ C9 record ∧ C10 record ∧ C11 record
 
--- ベースラインのひな形で、プロンプトを作り、LLM に送ってレスポンスを受け取り、出力を取り出し、STE を計算し、STE を単純平均する
+-- ベースラインテンプレートを用いてプロンプトを作成し、LLM に入力して応答を得て、出力を抽出し、STE を計算して平均する
 def T4 (record : Record) : Prop := C12 record ∧ C13 record ∧ C14 record ∧ C15 record ∧ C16 record
 
 -- 文献 scigymPaper を取得し、その記載 steDefinition（STE の定義）と scigymSmallDefinition（SciGym-small の定義）を参照する
 def T5 (record : Record) : Prop := C17 record ∧ C18 record ∧ C19 record
 
--- 提案のひな形の STE の単純平均と、ベースラインのひな形の STE の単純平均を得て、前者は後者より小さい
+-- 提案テンプレートの STE の平均と、ベースラインテンプレートの STE の平均を得て、前者は後者より小さい
 def T6 (record : Record) : Prop :=
   C11 record ∧ C16 record
   ∧ ∃ x ∈ (aggregateOf record meanP.function.name).number.toList, ∃ y ∈ (aggregateOf record meanB.function.name).number.toList, x < y
 
--- SciGym-small の問題で、提案のひな形の STE の単純平均は、ベースラインのひな形の STE の単純平均より小さい
+-- SciGym-small において、提案テンプレートの STE の平均は、ベースラインテンプレートの STE の平均より小さい
 def T0 (record : Record) : Prop := T1 record ∧ T2 record ∧ T3 record ∧ T4 record ∧ T5 record ∧ T6 record

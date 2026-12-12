@@ -6,8 +6,8 @@ SciGym-small の各問題で、反応を除いたモデル（partial）を LLM �
 提案のひな形と、ベースラインのひな形で、同じ手順を行う。 -/
 open MlReliabilityConditions
 
--- 実行する実験コードの commit（試運転の後に決める）
-opaque declaredCommit : String
+-- 実行する実験コードの commit
+def declaredCommit : String := "66e29e17a3b1f8477cba65a79c3f5f54aa08d0b1"
 
 -- 文字の値の、JSON の表記（宣言した関数の引数の値）
 def json (s : String) : String := (Lean.Json.str s).compress

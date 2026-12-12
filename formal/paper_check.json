@@ -1,32 +1,28 @@
 {
  "paperCheck": {
   "source": "paper/main.tex",
-  "buildCommit": "72df54b9aa20e38fd3ddad06ac3f9d6b3a42e1a5",
+  "buildCommit": "e7ece4964e4855987b409f8f98b85ea6f879121b",
   "sourceMatchesBuildCommit": true,
   "judgedCommit": "72df54b9aa20e38fd3ddad06ac3f9d6b3a42e1a5",
   "sentences": [
    [
-    "SciGym のベンチマークの small の分割（SciGym-small）は、反応の少ないモデルから成る。",
-    "T0/T5/C19"
-   ],
-   [
-    "SciGym-small の各問題で、提案のひな形からプロンプトを作って言語モデルに答えさせ、答えから出力を取り出して STE を計算し、STE を単純平均した。",
+    "データセットから提案テンプレートを用いてプロンプトを作成し、LLM に入力して応答を得て、応答から出力を抽出し、STE を計算して平均した。",
     "T0/T3"
    ],
    [
-    "ベースラインのひな形でも、各問題からプロンプトを作って言語モデルに答えさせ、答えから出力を取り出して STE を計算し、STE を単純平均した。",
+    "ベースラインテンプレートを用いて、同様にプロンプトの作成、LLM への入力、出力の抽出、STE の計算と平均を行った。",
     "T0/T4"
    ],
    [
-    "提案のひな形の STE の単純平均がベースラインのひな形の STE の単純平均より小さい、とはいえない。",
+    "提案テンプレートの STE の平均が、ベースラインテンプレートの STE の平均より小さいとはいえない。",
     "T0/T6"
    ],
    [
-    "SciGym-small の問題で、提案のひな形の STE の単純平均がベースラインのひな形の STE の単純平均より小さい、とはいえない。",
+    "SciGym-small において、提案テンプレートの STE の平均が、ベースラインテンプレートの STE の平均より小さいとはいえない。",
     "T0"
    ],
    [
-    "SciGym の論文 \\cite{scigym} を取得した。",
+    "文献 \\cite{scigym} を、AIRAS の検索で取得した。",
     "T0/T5/C17"
    ],
    [
@@ -34,59 +30,63 @@
     "T0/T5/C18"
    ],
    [
-    "提案の枝では、ベースラインのひな形に反応の要素の説明と別のモデルでの答えの例を足した提案のひな形を使い、データセットの各問題から、プロンプトを作った。",
+    "SciGym-small の定義として、文献 \\cite{scigym} の記載を参照した。",
+    "T0/T5/C19"
+   ],
+   [
+    "提案テンプレートを用いて、データセットからプロンプトを作成した。",
     "T0/T3/C7"
    ],
    [
-    "プロンプトを言語モデル \\val{exchanges.0.model} に送り、レスポンスを受け取った。",
+    "プロンプトを LLM \\val{exchanges.0.model} に入力し、応答を得た。",
     "T0/T3/C8"
    ],
    [
-    "言語モデルの設定値は、出力トークン数の上限が \\val{exchanges.0.settings.max_tokens}、温度が \\val{exchanges.0.settings.temperature}、シードが \\val{exchanges.0.seed} である。",
+    "LLM の設定値は、最大出力トークン数 \\val{exchanges.0.settings.max_tokens}、温度 \\val{exchanges.0.settings.temperature}、シード \\val{exchanges.0.seed} とした。",
     "T0/T3/C8"
    ],
    [
-    "レスポンスから、反応の要素を取り出して出力とした。",
+    "応答から出力を抽出した。",
     "T0/T3/C9"
    ],
    [
-    "出力と問題の正解から、公式の評価器で STE を計算した。",
+    "出力と正解から STE を計算した。",
     "T0/T3/C10"
    ],
    [
-    "問題ごとの STE を単純平均した。",
+    "STE を平均した。",
     "T0/T3/C11"
    ],
    [
-    "ベースラインの枝では、ベースラインのひな形で、同じ手順を行った。",
+    "ベースラインテンプレートについても、プロンプトの作成から STE の平均までを同様に行った。",
     "T0/T4"
    ],
    [
-    "データセット SciGym-small をダウンロードし、ファイルを得た。",
+    "データセット SciGym-small をダウンロードした。",
     "T0/T1/C1"
    ],
    [
-    "そのファイルを読み込み、\\val{datasetDownloads.0.fields.0.count} 問の問題と正解を得た。",
+    "そのファイル（\\val{datasetDownloads.0.fields.0.count} 件）を読み込んだ。",
     "T0/T1/C2"
    ],
    [
-    "宣言した計算環境を使用した、とはいえない。",
+    "事前に定めた計算環境を使用したとはいえない。",
     "T0/T2/C3"
    ],
    [
-    "実験コードは \\val{code.language} で動かした。",
+    "事前に定めたコードと依存ライブラリ（\\val{code.language}）を使用した。",
     "T0/T2/C4"
    ],
    [
-    "言語モデルのファイルをダウンロードした。",
+    "モデルのファイルをダウンロードした。",
     "T0/T2/C5"
    ],
    [
-    "llama.cpp の推論サーバーで、そのファイルのモデルを動かした。",
+    "推論サーバーで、そのファイルのモデルを実行した。",
     "T0/T2/C6"
    ],
    [
-    "提案のひな形の STE の単純平均 \\val{calls.549.returned.0.number} が、ベースラインのひな形の STE の単純平均 \\val{calls.1098.returned.0.number} より小さい、とはいえない。",
+    "提案テンプレートの STE の平均 \\val{calls.549.returned.0.number} が、ベースラインテンプレートの STE の平均 \\val{calls.1098.returned.0.number} より小さいとはいえない。",
     "T0/T6"
    ]
   ],
@@ -167,41 +167,36 @@
    "T0/T6"
   ],
   "negatedSentences": [
-   "提案のひな形の STE の単純平均がベースラインのひな形の STE の単純平均より小さい、とはいえない。",
-   "SciGym-small の問題で、提案のひな形の STE の単純平均がベースラインのひな形の STE の単純平均より小さい、とはいえない。",
-   "宣言した計算環境を使用した、とはいえない。",
-   "提案のひな形の STE の単純平均 \\val{calls.549.returned.0.number} が、ベースラインのひな形の STE の単純平均 \\val{calls.1098.returned.0.number} より小さい、とはいえない。"
+   "提案テンプレートの STE の平均が、ベースラインテンプレートの STE の平均より小さいとはいえない。",
+   "SciGym-small において、提案テンプレートの STE の平均が、ベースラインテンプレートの STE の平均より小さいとはいえない。",
+   "事前に定めた計算環境を使用したとはいえない。",
+   "提案テンプレートの STE の平均 \\val{calls.549.returned.0.number} が、ベースラインテンプレートの STE の平均 \\val{calls.1098.returned.0.number} より小さいとはいえない。"
   ],
   "mainRewriteCount": 0
  },
  "paperJudgements": [
   {
-   "sentence": "SciGym のベンチマークの small の分割（SciGym-small）は、反応の少ないモデルから成る。",
+   "sentence": "データセットから提案テンプレートを用いてプロンプトを作成し、LLM に入力して応答を得て、応答から出力を抽出し、STE を計算して平均した。",
    "verdict": "same",
    "reason": ""
   },
   {
-   "sentence": "SciGym-small の各問題で、提案のひな形からプロンプトを作って言語モデルに答えさせ、答えから出力を取り出して STE を計算し、STE を単純平均した。",
+   "sentence": "ベースラインテンプレートを用いて、同様にプロンプトの作成、LLM への入力、出力の抽出、STE の計算と平均を行った。",
    "verdict": "same",
    "reason": ""
   },
   {
-   "sentence": "ベースラインのひな形でも、各問題からプロンプトを作って言語モデルに答えさせ、答えから出力を取り出して STE を計算し、STE を単純平均した。",
+   "sentence": "提案テンプレートの STE の平均が、ベースラインテンプレートの STE の平均より小さいとはいえない。",
    "verdict": "same",
    "reason": ""
   },
   {
-   "sentence": "提案のひな形の STE の単純平均がベースラインのひな形の STE の単純平均より小さい、とはいえない。",
+   "sentence": "SciGym-small において、提案テンプレートの STE の平均が、ベースラインテンプレートの STE の平均より小さいとはいえない。",
    "verdict": "same",
    "reason": ""
   },
   {
-   "sentence": "SciGym-small の問題で、提案のひな形の STE の単純平均がベースラインのひな形の STE の単純平均より小さい、とはいえない。",
-   "verdict": "same",
-   "reason": ""
-  },
-  {
-   "sentence": "SciGym の論文 \\cite{scigym} を取得した。",
+   "sentence": "文献 \\cite{scigym} を、AIRAS の検索で取得した。",
    "verdict": "same",
    "reason": ""
   },
@@ -211,72 +206,77 @@
    "reason": ""
   },
   {
-   "sentence": "提案の枝では、ベースラインのひな形に反応の要素の説明と別のモデルでの答えの例を足した提案のひな形を使い、データセットの各問題から、プロンプトを作った。",
+   "sentence": "SciGym-small の定義として、文献 \\cite{scigym} の記載を参照した。",
    "verdict": "same",
    "reason": ""
   },
   {
-   "sentence": "プロンプトを言語モデル \\val{exchanges.0.model} に送り、レスポンスを受け取った。",
+   "sentence": "提案テンプレートを用いて、データセットからプロンプトを作成した。",
    "verdict": "same",
    "reason": ""
   },
   {
-   "sentence": "言語モデルの設定値は、出力トークン数の上限が \\val{exchanges.0.settings.max_tokens}、温度が \\val{exchanges.0.settings.temperature}、シードが \\val{exchanges.0.seed} である。",
+   "sentence": "プロンプトを LLM \\val{exchanges.0.model} に入力し、応答を得た。",
    "verdict": "same",
    "reason": ""
   },
   {
-   "sentence": "レスポンスから、反応の要素を取り出して出力とした。",
+   "sentence": "LLM の設定値は、最大出力トークン数 \\val{exchanges.0.settings.max_tokens}、温度 \\val{exchanges.0.settings.temperature}、シード \\val{exchanges.0.seed} とした。",
    "verdict": "same",
    "reason": ""
   },
   {
-   "sentence": "出力と問題の正解から、公式の評価器で STE を計算した。",
+   "sentence": "応答から出力を抽出した。",
    "verdict": "same",
    "reason": ""
   },
   {
-   "sentence": "問題ごとの STE を単純平均した。",
+   "sentence": "出力と正解から STE を計算した。",
    "verdict": "same",
    "reason": ""
   },
   {
-   "sentence": "ベースラインの枝では、ベースラインのひな形で、同じ手順を行った。",
+   "sentence": "STE を平均した。",
    "verdict": "same",
    "reason": ""
   },
   {
-   "sentence": "データセット SciGym-small をダウンロードし、ファイルを得た。",
+   "sentence": "ベースラインテンプレートについても、プロンプトの作成から STE の平均までを同様に行った。",
    "verdict": "same",
    "reason": ""
   },
   {
-   "sentence": "そのファイルを読み込み、\\val{datasetDownloads.0.fields.0.count} 問の問題と正解を得た。",
+   "sentence": "データセット SciGym-small をダウンロードした。",
    "verdict": "same",
    "reason": ""
   },
   {
-   "sentence": "宣言した計算環境を使用した、とはいえない。",
+   "sentence": "そのファイル（\\val{datasetDownloads.0.fields.0.count} 件）を読み込んだ。",
    "verdict": "same",
    "reason": ""
   },
   {
-   "sentence": "実験コードは \\val{code.language} で動かした。",
+   "sentence": "事前に定めた計算環境を使用したとはいえない。",
    "verdict": "same",
    "reason": ""
   },
   {
-   "sentence": "言語モデルのファイルをダウンロードした。",
+   "sentence": "事前に定めたコードと依存ライブラリ（\\val{code.language}）を使用した。",
    "verdict": "same",
    "reason": ""
   },
   {
-   "sentence": "llama.cpp の推論サーバーで、そのファイルのモデルを動かした。",
+   "sentence": "モデルのファイルをダウンロードした。",
    "verdict": "same",
    "reason": ""
   },
   {
-   "sentence": "提案のひな形の STE の単純平均 \\val{calls.549.returned.0.number} が、ベースラインのひな形の STE の単純平均 \\val{calls.1098.returned.0.number} より小さい、とはいえない。",
+   "sentence": "推論サーバーで、そのファイルのモデルを実行した。",
+   "verdict": "same",
+   "reason": ""
+  },
+  {
+   "sentence": "提案テンプレートの STE の平均 \\val{calls.549.returned.0.number} が、ベースラインテンプレートの STE の平均 \\val{calls.1098.returned.0.number} より小さいとはいえない。",
    "verdict": "same",
    "reason": ""
   }

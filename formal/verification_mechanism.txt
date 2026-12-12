@@ -1,1 +1,1 @@
-git+https://github.com/auto-res2/lean-first-verification@44ef0854920a7d60c49da9dd82b80b7a1fece8a4
+git+https://github.com/auto-res2/lean-first-verification@2233366dc98b807a407f5e7bc5a8ba52cd0456f9

@@ -321,7 +321,7 @@ def env : DeclaredHardwareAndOs :=
         osName := "Ubuntu"
         osVersion := "24.04"
         kernelRelease := "6.14.0-1017-azure"
-        cpuModel := "AMD Ryzen 9 7950X3D 16-Core Processor"
+        cpuModel := "AMD Ryzen 9 9950X 16-Core Processor"
         cpuArchitecture := "x86_64"
         physicalCoreCount := 4
         logicalCpuCount := 8
@@ -477,7 +477,7 @@ def server : DeclaredInferenceServer :=
   { archiveChecksum := "59087e9af2e630a53bc41949c297b69a34d8c2b5aa6b60e1aa1fe11804d0a76b"
     command := ["server/llama-b12977/llama-server", "-m", "models/Qwen3-0.6B-Q8_0.gguf", "-a", "Qwen3-0.6B-Q8_0", "--host", "127.0.0.1", "--port", "18081", "-t", "6", "-np", "1", "-c", "8192", "--no-context-shift", "--no-cache-prompt", "-v"]
     parallelism := { threadCount := 32, processCount := 1, gpuCount := 0 }
-    memoryUsageLimitMebibytes := 8192
+    memoryUsageLimitMebibytes := 12288
     contextLength := 8192
     concurrentRequestCount := 1
     chatTemplateChecksum := "57f1fd00f0013a2be96aa79b857391f27e23df5b5f847072b524c897e24d0361"
